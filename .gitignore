@@ -1,0 +1,5 @@
+"asl_alphabet_train/" 
+"asl_alphabet_test/" 
+"best_model.h5" 
+.ipynb_checkpoints/
+"my_model.keras"
